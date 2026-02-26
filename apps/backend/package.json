@@ -38,7 +38,7 @@
     "@bull-board/express": "^6.16.4",
     "@bull-board/nestjs": "^6.16.4",
     "@dreamtalesai/auth": "workspace:*",
-    "@hedystia/better-auth-typeorm": "^0.4.5",
+    "@hedystia/better-auth-typeorm": "^0.6.1",
     "@liaoliaots/nestjs-redis-health": "^9.0.4",
     "@nestjs/bullmq": "^11.0.4",
     "@nestjs/cache-manager": "^3.1.0",
