@@ -59,7 +59,7 @@
     "@trpc/server": "^11.8.1",
     "ai": "^6.0.48",
     "amqp-connection-manager": "^5.0.0",
-    "amqplib": "^0.10.9",
+    "amqplib": "^1.0.3",
     "better-auth": "^1.4.17",
     "bullmq": "^5.66.6",
     "cache-manager": "^7.2.8",
