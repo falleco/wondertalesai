@@ -35,7 +35,7 @@
     "@better-auth/passkey": "^1.4.17",
     "@better-auth/stripe": "^1.4.17",
     "@bull-board/api": "^6.16.4",
-    "@bull-board/express": "^6.16.4",
+    "@bull-board/express": "^7.0.0",
     "@bull-board/nestjs": "^6.16.4",
     "@dreamtalesai/auth": "workspace:*",
     "@hedystia/better-auth-typeorm": "^0.4.5",
